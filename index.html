@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <link rel="stylesheet" href="style2.css"/>
+
+</head>
+<body>
+<header class="header">
+  <div class="header-links" id="navMenu">
+    <div class ="close" onclick="document.getElementById('navMenu').classList.remove('open')">
+      <i class="fa fa-times"></i>
+    </div>
+
+    <a href="#">HOME</a>
+    <a href="#">BAND</a>
+    <a href="#">TOUR</a>
+    <a href="#">CONTACT</a>
+    <div class="dropdown">
+       <a href="#" onclick="this.classList.toggle('active'); this.nextElementSibling.classList.toggle('show'); return false;">
+    MORE <i class="fa-solid fa-caret-down"></i></a>
+      <div class="sub-dropdown">
+        <div>Merchandise</div>
+        <div>Extras</div>
+        <div>Media</div> 
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="search"><i class="fa-solid fa-magnifying-glass"></i></a>
+
+  <div class="menu-icon" onclick="document.getElementById('navMenu').classList.toggle('open')">
+    <i class="fa fa-bars"></i>
+  </div>
+</header>
+
+<div class="slideshow">
+  <div class="slide">
+    <img src="la.jpg" alt="Los Angeles">
+    <div class="text">
+      <h3>Los Angeles</h3>
+      <p><b>We had the best time playing at Venice Beach!</b></p>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="ny.jpg" alt="New York">
+    <div class="text">
+      <h3>New York</h3>
+      <p><b>The atmosphere in New York is unforgettable.</b></p>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="chicago.jpg" alt="Chicago">
+    <div class="text">
+      <h3>Chicago</h3>
+      <p><b>Thank you, Chicago - a night we won't forget.</b></p>
+    </div>
+  </div>
+</div>
+<div class="band-section">
+    <h2>THE BAND</h2>
+    <p class ="opacity"><i>We love music</i></p>
+    <p class="para1">
+        We have created a fictional band website. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+      ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur
+      adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+    </p>
+</div>
+
+<div class="row">
+    <div class= "w3-third">
+        <p>Name</p>
+        <img src="bandmember.jpg" alt="random name" style="width:60%">
+        </div>
+        <div class= "w3-third">
+        <p>Name</p>
+        <img src="bandmember.jpg" alt="random name" style="width:60%">
+        </div>
+        <div class= "w3-third">
+        <p>Name</p>
+        <img src="bandmember.jpg" alt="random name" style="width:60%">
+        </div>
+</div>
+
+<div class="black-container" >
+    <h2 class="tour">TOUR DATES</h2>
+    <p class ="para2"><i>Remember to book your tickets!</i></p>
+    <br>
+<div class="box">
+    <ul>
+        <li class="w3-padding">
+            September<span class="tag-on">Sold out</span>
+        </li>
+         <li class="w3-padding">
+            October<span class="tag-on">Sold out</span>
+        </li>
+         <li class="w3-padding">
+            November<span class="badge">3</span>
+        </li>
+    </ul>
+    </div>
+</div>
+<div class="splide">
+  <div class="splide__track">
+    <ul class="splide__list">
+
+      <li class="splide__slide">
+        <div class="tour-card">
+          <img src="newyork.jpg" alt="New York">
+          <div class="tour-body">
+            <h3>New York</h3>
+            <p class="date">Fri 27 Nov 2016</p>
+            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+            <button  class="btn"  onclick="openModal('New York')">Buy Tickets</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="splide__slide">
+        <div class="tour-card">
+          <img src="paris.jpg" alt="Paris">
+          <div class="tour-body">
+            <h3>Paris</h3>
+            <p class="date">Sat 28 Nov 2016</p>
+            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+            <button  class="btn"  onclick="openModal('Paris')">Buy Tickets</button>
+          </div>
+        </div>
+      </li>
+
+         <li class="splide__slide">
+        <div class="tour-card">
+          <img src="Los-Angeles.jpg" alt="Paris">
+          <div class="tour-body">
+            <h3>Los-Angeles</h3>
+            <p class="date">Sat 28 Nov 2016</p>
+            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+            <button  class="btn"  onclick="openModal('Los Angeles')">Buy Tickets</button>
+          </div>
+        </div>
+      </li>
+
+      <li class="splide__slide">
+        <div class="tour-card">
+          <img src="sanfran.jpg" alt="San Francisco">
+          <div class="tour-body">
+            <h3>San Francisco</h3>
+            <p class="date">Sun 29 Nov 2016</p>
+            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+            <button  class="btn"  onclick="openModal('San Francisco')">Buy Tickets</button>
+          </div>
+        </div>
+      </li>
+
+      
+      <li class="splide__slide">
+        <div class="tour-card">
+          <img src="france.jpg" alt="San Francisco">
+          <div class="tour-body">
+            <h3>France</h3>
+            <p class="date">Sun 29 Nov 2016</p>
+            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+            <button  class="btn"  onclick="openModal('France')">Buy Tickets</button>
+          </div>
+        </div>
+      </li>
+
+        <li class="splide__slide">
+        <div class="tour-card">
+          <img src="chicago.jpg" alt="San Francisco">
+          <div class="tour-body">
+            <h3>Chicago</h3>
+            <p class="date">Sun 29 Nov 2016</p>
+            <p>Praesent tincidunt sed tellus ut rutrum sed vitae justo.</p>
+            <button  class="btn"  onclick="openModal('Chicago')">Buy Tickets</button>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modalOverlay"></div>
+
+<div class="modal" id="ticketModal">
+  <div class="modal-header">
+    <span id="modalTitle"><i class="fa-solid fa-suitcase"></i> Tickets</span>
+    <span class="close" onclick="closeModal()">&times;</span>
+  </div>
+  <div class="modal-body">
+    <label for="quantity"><i class="fa-solid fa-cart-shopping"></i>Tickets, $15 per person </label>
+    <input type="number" id="quantity" placeholder="How many?" >
+
+    <label for="email"><i class="fa-solid fa-user"></i> Send To</label>
+    <input type="email" id="email" placeholder="Enter email">
+  </div>
+  <div class="modal-footer">
+    <button class="btn-pay">PAY<i class="fa-solid fa-check"></i></button>
+    <button class="btn-close" onclick="closeModal()"> Close<i class="fa-solid fa-xmark"></i></button>
+    <div class="help"> Need<a href="#"> help?</a></div>
+  </div>
+</div>
+<div class="contact-page">
+    <h2 class="head">CONTACT</h2>
+    <p class="para3"><i>Fan? Drop a note!</i></p>
+<div class="c">
+    <div class="c1">
+        <i class="fa fa-map-marker"></i>Chicago,US
+        <br>
+        <i class="fa fa-phone"></i>Phone: +00 151515
+        <br>
+        <i class="fa fa-envelope"></i>Email: mail@gmail.com
+        <br>
+    
+    </div>
+    <div class="c2">
+        <form action="action_page.php" target="_blank">
+            <div class="half-row">
+                <input type="text" placeholder="Name" required name="Name">
+                <input type="text" placeholder="email" required name="email">
+                </div>
+            <input type="text" placeholder="message" required name="message">
+            <button class ="button" type="submit">SEND</button>
+            
+        </form>
+    </div>
+</div>
+</div>
+
+<div class="img-last"><img src="map.jpg" alt="last image"></div>
+
+<div class="footer">
+    <i class="fa-brands fa-square-facebook"></i>
+    <i class="fa-brands fa-instagram"></i>
+    <i class="fa-brands fa-square-snapchat"></i>
+   <i class="fa-brands fa-pinterest-p"></i>
+   <i class="fa-brands fa-twitter"></i>
+   <i class="fa-brands fa-linkedin-in"></i>
+    <p class="last">
+        Powered by <a href="https:www.w3schools.com/w3css/default.asp">w3.css</a>
+    </p>
+</div>
+<script src =script.js></script>
+
+</body>
+</html>
+
+
